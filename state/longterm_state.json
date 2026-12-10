@@ -2,7 +2,7 @@
   "alerted_fraction": {
     "JEPQ": 0.5,
     "QQQ": 0.5,
-    "SCHD": 0.25,
+    "SCHD": 0.5,
     "VOO": 0.25
   },
   "allocated": {},
