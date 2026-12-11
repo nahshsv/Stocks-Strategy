@@ -1,9 +1,9 @@
 {
   "alerted_fraction": {
-    "JEPQ": 0.5,
-    "QQQ": 0.5,
-    "SCHD": 0.5,
-    "VOO": 0.25
+    "JEPQ": 1.0,
+    "QQQ": 1.0,
+    "SCHD": 1.0,
+    "VOO": 1.0
   },
   "allocated": {},
   "month": "2026-12",
